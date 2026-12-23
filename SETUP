@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "my first commit"
+git remote add origin <replace this with your github repo link including the triangle brackets>
+git branch -M main
+git push -u origin main
