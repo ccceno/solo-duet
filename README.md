@@ -1,2 +1,1 @@
 # solo-duet
-yuri
